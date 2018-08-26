@@ -96,7 +96,8 @@ DATABASES = {
         'USER': 'root',
         'PASSWORD': 'root123',
         'PORT': '3306',
-        'OPTIONS':{'init_command':'SET storage_engine=INNODB;'},
+        'OPTIONS': {'init_command': 'SET storage_engine=INNODB;'}
+
     }
 }
 
