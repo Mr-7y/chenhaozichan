@@ -9,8 +9,8 @@ from .models import Menu, Role
 
 
 class GlobalSettings(object):
-    site_title = "江苏沙盒科技协同办公平台后台管理系统"
-    site_footer = "Copyright © 2016-2017 江苏沙盒科技. Version1.0.0"
+    site_title = "贵人贷协同办公平台后台管理系统"
+    site_footer = "Copyright © 2016-2017 宸豪科技. Version1.0.0"
     menu_style = "accordion"  # 导航菜单折叠
 
 
